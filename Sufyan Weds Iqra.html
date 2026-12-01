@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sufyan Weds Iqra</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Lato:wght@300;400;700&family=Amiri&display=swap" rel="stylesheet">
+<style>
+:root{--plum:#3a1a24;--dark:#2a1218;--gold:#d4a853;--cream:#f6ead8;--line:#7a5238;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--dark);color:var(--cream);font-family:'Lato',sans-serif;font-weight:300;text-align:center;overflow-x:hidden}
+body.lock{overflow:hidden}
+.script{font-family:'Great Vibes','Brush Script MT',cursive;font-weight:400;color:var(--gold)}
+.serif{font-family:'Cormorant Garamond',Georgia,serif}
+.ar{font-family:'Amiri','Noto Naskh Arabic',serif;color:var(--gold);line-height:1.9}
+.cap{letter-spacing:.3em;text-transform:uppercase;font-size:.8rem;color:var(--gold)}
+.orn{color:var(--gold);letter-spacing:.9em;padding-left:.9em}
+.btn{display:inline-block;border:1px solid var(--gold);color:var(--cream);background:none;padding:12px 22px;letter-spacing:.25em;text-transform:uppercase;font:inherit;font-size:.78rem;text-decoration:none;cursor:pointer}
+/* intro */
+#intro{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 0%,#2a5a32,#1a3a22 55%,#10261a);transition:opacity 1.4s ease,visibility 1.4s;cursor:pointer}
+#intro.gone{opacity:0;visibility:hidden}
+.arch{position:relative;width:min(88vw,440px);height:min(64vh,540px);border:1px solid var(--gold);border-radius:999px 999px 18px 18px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px}
+.arch::before{content:"";position:absolute;inset:-12px;border:1px solid rgba(212,168,83,.35);border-radius:999px 999px 28px 28px;pointer-events:none}
+#intro .ar{font-size:clamp(1.5rem,7vw,2rem)}
+#intro .nm{font-size:clamp(2.8rem,14vw,4rem);line-height:1.05}
+#intro .w{font-family:'Cormorant Garamond',serif;font-style:italic;letter-spacing:.35em;font-size:1.4rem;margin:.1em 0}
+#intro .btn{margin-top:20px;padding:12px 26px}
+.fu{opacity:0;transform:translateY(18px);animation:fu 1.2s ease forwards}
+@keyframes fu{to{opacity:1;transform:none}}
+/* petals + sparkles */
+#pl{position:fixed;inset:0;z-index:70;pointer-events:none;overflow:hidden;transition:opacity 2s}
+.petal{position:absolute;top:0;border-radius:0 100% 0 100%;opacity:0;animation:fall linear infinite}
+@keyframes fall{0%{transform:translate3d(0,-10vh,0) rotate(0);opacity:0}10%{opacity:.9}100%{transform:translate3d(var(--dx),112vh,0) rotate(var(--r));opacity:.8}}
+.sp{position:absolute;color:var(--gold);animation:tw 3s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:.15;transform:scale(.6)}50%{opacity:1;transform:scale(1.15)}}
+/* hero */
+.hero{position:relative;background:radial-gradient(circle at 50% 0%,#3d1b26,#2b141b 60%,#241017);display:flex;align-items:center;justify-content:center;padding:34px 14px;overflow:hidden}
+.hero .arch{height:auto;border-color:rgba(212,168,83,.3);padding:34px 16px 30px}
+.hero .arch::before{border-color:rgba(212,168,83,.2)}
+.hero .ar{font-size:clamp(1.6rem,7.5vw,2.2rem)}
+.hero p{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(1rem,4.4vw,1.25rem);margin:.25em 0}
+.hero .par{font-style:normal;font-weight:500;font-size:clamp(1.3rem,5.5vw,1.7rem);color:var(--cream)}
+.hero .nm{font-size:clamp(2.8rem,14vw,3.8rem);line-height:1}
+.hero .w{font-family:'Great Vibes',cursive;font-size:1.5rem;color:var(--cream);margin:-2px 0}
+.hero .btn{margin-top:14px}
+/* sections */
+section{padding:46px 18px}
+.s1{background:var(--plum)}.s2{background:var(--dark)}
+h2.big{font-family:'Cormorant Garamond',serif;font-weight:400;color:var(--cream);font-size:clamp(1.9rem,8.5vw,2.5rem);margin:.1em 0 .25em}
+.lab{font-size:clamp(1.7rem,7.5vw,2.1rem);margin:0}
+.sub{font-size:clamp(.9rem,4vw,1.05rem);color:rgba(246,234,216,.7);margin:0 0 10px}
+.date{font-size:clamp(1.3rem,6vw,1.7rem);margin:.3em 0 .8em;color:var(--gold)}
+.cd{display:flex;justify-content:center;gap:10px}
+.cd div{border:1px solid rgba(212,168,83,.5);border-radius:6px;padding:8px 2px;width:60px}
+.cd b{display:block;font:500 1.6rem 'Cormorant Garamond',serif;color:var(--gold)}
+.cd span{font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--cream)}
+.divd{display:flex;align-items:center;gap:20px;max-width:560px;margin:14px auto 24px;color:var(--gold)}
+.divd::before,.divd::after{content:"";flex:1;height:1px;background:var(--line)}
+/* carousel */
+#row{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px calc((100% - min(56vw,250px))/2) 14px;margin:14px -18px 0;scrollbar-width:none}
+#row::-webkit-scrollbar{display:none}
+.fr{flex:0 0 min(56vw,250px);scroll-snap-align:center;border:1px solid rgba(212,168,83,.35);border-radius:12px;padding:9px;cursor:pointer;transition:transform .5s,opacity .5s}
+.dots{display:flex;justify-content:center;gap:10px;margin-top:8px}
+.dots i{width:14px;height:14px;border-radius:50%;background:#7a5238;cursor:pointer;transition:.4s}
+.dots i.on{background:var(--gold)}
+/* card face */
+.face{container-type:inline-size;position:relative;aspect-ratio:3/4;border-radius:8px;overflow:hidden;color:#f3e7cf;box-shadow:0 8px 30px rgba(0,0,0,.4)}
+.face::before,.face::after{content:"";position:absolute;border:1px solid rgba(212,168,83,.75);pointer-events:none}
+.face::before{inset:3.5%}.face::after{inset:5.5%;border-style:dotted;opacity:.7}
+.face.g{background:radial-gradient(circle at 30% 20%,#3e7340,#1f4d2b 70%)}
+.face.m{background:radial-gradient(circle at 30% 20%,#7a1630,#4e0b1b 75%)}
+.face.c{background:radial-gradient(circle at 30% 20%,#fffaf0,#f3e7d0);color:#5a1224}
+.face .in{position:absolute;inset:0;padding:9cqw 11cqw;display:flex}
+.face .a{flex:1;border:1px solid rgba(212,168,83,.7);border-radius:40cqw 40cqw 0 0;padding:16cqw 4cqw 4cqw;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.4cqw}
+.face .a::before{content:"❀";position:absolute;top:8.5cqw;color:#d4a853;font-size:7cqw}
+.face p{margin:0;font:400 2.5cqw/1.5 'Cormorant Garamond',serif}
+.face .b{letter-spacing:.2em;font-weight:600;font-size:2.6cqw}
+.face .bis{font:400 8cqw/1.7 'Amiri',serif;color:#d4a853}
+.face.c .bis{color:#6b1426}
+.face .n{font:400 11.5cqw/1 'Great Vibes',cursive;color:#f6ead8}
+.face.c .n{color:#6b1426}
+.face .t{font:400 14cqw/1 'Great Vibes',cursive;color:#f6ead8;margin-top:1cqw}
+.face.c .t{color:#6b1426}
+.face .u{letter-spacing:.2em;font-size:2.3cqw}
+/* events */
+.ec{max-width:520px;margin:0 auto 20px;border:1px solid var(--gold);border-radius:20px;padding:24px 16px 22px}
+.ec.g{background:linear-gradient(160deg,#235a2e,#173d20)}
+.ec.m{background:linear-gradient(160deg,#66101f,#4a0a17)}
+.ec.c{background:#fcf3e3;color:#5a1224}
+.ec .script{font-size:clamp(2.8rem,13vw,3.6rem);line-height:1.05}
+.ec p{margin:.25em 0;font-size:1.1rem}
+.ec .v{font-weight:700;font-size:1.2rem}
+.ec .cdn{font:400 clamp(1.25rem,6vw,1.6rem) 'Cormorant Garamond',serif;margin:14px 0 14px}
+.ec .btn{padding:10px 22px;letter-spacing:0;text-transform:none;border-radius:40px;font-size:1rem;color:inherit}
+/* timeline */
+.tl{position:relative;max-width:560px;margin:0 auto;text-align:left;padding-left:24px}
+.tl::before{content:"";position:absolute;left:7px;top:10px;bottom:10px;width:2px;background:var(--gold)}
+.tl div{position:relative;padding:0 0 22px 52px}
+.tl div::before{content:"";position:absolute;left:-26px;top:2px;width:20px;height:20px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 5px var(--dark)}
+.tl small{display:block;font-size:.8rem;letter-spacing:.25em;text-transform:uppercase;color:var(--gold);font-weight:400}
+.tl b{display:block;font:500 clamp(1.6rem,7vw,2rem) 'Cormorant Garamond',serif;margin:.1em 0 .05em}
+.tl span{font-size:1rem;opacity:.8}
+/* contact */
+.ct{border:1px solid var(--line);border-radius:14px;max-width:420px;margin:10px auto;padding:12px}
+.ct a{display:inline-block;margin:12px 5px 0;padding:10px 20px;border:1px solid var(--gold);border-radius:30px;color:var(--cream);text-decoration:none;font-weight:400}
+.ct a.f{background:var(--gold);color:#2a1218}
+.lf{max-width:520px;margin:0 auto 26px;border:1px solid var(--gold);border-radius:20px;padding:22px 16px;background:linear-gradient(160deg,#66101f,#4a0a17)}
+.lf .script{font-size:clamp(2.4rem,11vw,3rem);line-height:1.1}
+.lf ul{list-style:none;margin:8px 0 0;padding:0}
+.lf li{font:400 1.2rem/1.7 'Cormorant Garamond',serif}
+.lf .rs{margin-top:14px;padding-top:14px;border-top:1px solid rgba(212,168,83,.35)}
+/* lightbox */
+#lb{position:fixed;inset:0;z-index:80;background:rgba(10,4,6,.92);display:none;align-items:center;justify-content:center;padding:20px}
+#lb.on{display:flex}
+#lb .face{width:min(90vw,440px)}
+#lb button{position:absolute;background:none;border:0;color:#fff;font-size:2.6rem;padding:12px;cursor:pointer}
+#x{top:calc(8px + env(safe-area-inset-top,0px));right:10px}#pv{left:2px}#nx{right:2px}
+.rv{opacity:0;transform:translateY(34px);transition:opacity 1.1s ease,transform 1.1s ease}.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.petal,.sp{animation:none}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body class="lock">
+
+<div id="intro">
+  <div class="arch">
+    <div class="ar fu" style="animation-delay:.2s">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+    <div class="cap fu" style="animation-delay:.6s;color:var(--cream);font-weight:300">You are warmly invited to</div>
+    <div class="nm script fu" style="animation-delay:1s">Sufyan</div>
+    <div class="w fu" style="animation-delay:1.4s">Weds</div>
+    <div class="nm script fu" style="animation-delay:1.8s">Iqra</div>
+    <div class="btn fu" style="animation-delay:2.3s">Tap to open</div>
+  </div>
+</div>
+<div id="pl"></div>
+
+<header class="hero" id="hero">
+  <div class="arch">
+    <div class="ar">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+    <div class="orn">✦ ✦ ✦</div>
+    <p>With the blessing of Almighty Allah</p>
+    <p class="par">Mr. &amp; Mrs. Akram</p>
+    <p>joyfully invite you to the wedding ceremony of their beloved son</p>
+    <div class="nm script">Sufyan</div>
+    <div class="w">weds</div>
+    <div class="nm script">Iqra</div>
+    <div class="orn" style="margin-top:20px">✦ ✦ ✦</div>
+    <a class="btn" href="#cards">View Invitation Cards</a>
+  </div>
+</header>
+
+<section class="s2 rv">
+  <div class="cap">Save the date</div>
+  <div class="date serif">13 · 14 · 16 December 2026</div>
+  <h2 class="big" style="font-size:clamp(2rem,9vw,2.8rem)">Counting down</h2>
+  <div class="cd" id="cd"></div>
+</section>
+
+<section class="s1 rv" id="cards">
+  <p class="script lab">Our invitations</p>
+  <h2 class="big">Your Wedding Cards</h2>
+  <p class="sub">Swipe to see all three · tap a card to enlarge</p>
+  <div id="row"></div>
+  <div class="dots" id="dots"></div>
+</section>
+
+<section class="s2 rv">
+  <p class="script lab">The celebrations</p>
+  <h2 class="big">Event Details</h2>
+  <div class="divd">❦</div>
+  <div id="evs"></div>
+</section>
+
+<section class="s1 rv">
+  <p class="script lab">Day by day</p>
+  <h2 class="big">Timeline of the Days</h2>
+  <div class="divd">❦</div>
+  <div class="tl" id="tl"></div>
+</section>
+
+<section class="s2 rv" style="padding-bottom:50px">
+  <div class="orn">✦</div>
+  <p class="script lab" style="margin-top:14px">With love &amp; gratitude</p>
+  <p class="serif" style="font-size:1.15rem;font-style:italic;max-width:420px;margin:8px auto 16px">With hearts full of love, the family looks forward to welcoming you.</p>
+  <div class="lf"><div class="script">Looking forward</div><ul><li>Muhammad Saleem (Late)</li><li>Muhammad Ameen</li><li>Muhammad Akram</li><li>Abdul Sattar</li></ul><div class="script rs">RSVP</div><ul><li>Adeel Ahmed</li><li>Muhammad Umer Ali</li><li>Abdulrehman</li><li>Muhammad Kashif</li><li>Hafiz Arham</li><li>Hafiz Abdulraheem</li></ul></div>
+  <div class="cap" style="color:var(--cream)">Contact Numbers:</div>
+  <div id="cts"></div>
+</section>
+
+<div id="lb"><button id="x">✕</button><button id="pv">‹</button><div id="big" aria-label="Invitation card enlarged"></div><button id="nx">›</button></div>
+
+<script>
+// ===== EDIT YOUR DETAILS HERE =====
+const C={groom:"Sufyan",bride:"Iqra",surname:"Akram",
+ contacts:[{n:"03116810497",w:"923116810497"},{n:"03124142188",w:"923124142188"}]};
+const E=[
+ {k:"Mehndi",cls:"g",d:"13 December 2026",t:"6:00 PM onwards",v:"Their Residence",at:"2026-12-13T18:00",end:"20261213T220000",s:"20261213T180000",
+  tl:"13 December · 6:00 PM onwards",tv:"Their Residence",
+  lines:["Date : 13 December","Time : 6PM Onwards","VENUE - Their Residence"]},
+ {k:"Barat",cls:"m",d:"14 December 2026",t:"Sehra Bandi 11:00 AM · Departure 12:00 PM",v:"Their Residence",at:"2026-12-14T11:00",s:"20261214T110000",end:"20261214T160000",
+  lines:["DATE - 14 DECEMBER","Sehra Bandi - 11:00 AM","Barat Departure - 12:00 PM","VENUE - At Their Residence"]},
+ {k:"Walima",cls:"c",d:"16 December 2026",t:"Lunch 1:00 PM",v:"Flame And Coal",at:"2026-12-16T13:00",s:"20261216T130000",end:"20261216T160000",
+  lines:["DATE - 16 DECEMBER","Lunch - 1:00 PM","VENUE - Flame And Coal"]}
+];
+const TL=[["13 December · 6:00 PM onwards","Mehndi","Their Residence"],["14 December · 11:00 AM","Sehra Bandi","At their residence"],["14 December · 12:00 PM","Barat Departure","From their residence"],["16 December · 1:00 PM","Walima Lunch","Flame And Coal"]];
+// ==================================
+const $=id=>document.getElementById(id),R=(a,b)=>a+Math.random()*(b-a);
+document.title=C.groom+" Weds "+C.bride;
+const face=e=>`<div class="face ${e.cls}"><div class="in"><div class="a"><div class="bis">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div><p>With the blessing of Allah and the love of our families</p><p class="b">MR. &amp; MRS. ${C.surname.toUpperCase()}</p><p>are delighted to invite you to the<br>wedding ceremony of their son</p><div class="n">${C.groom} Ali</div><p class="u">YOU’RE INVITED TO THE</p><div class="t">${e.k}</div><p>Ceremony</p>${e.lines.map(l=>`<p>${l}</p>`).join("")}<p style="margin-top:3cqw">Join us for an evening of joy &amp; beautiful memories,<br>We can’t wait to celebrate with you.</p></div></div></div>`;
+$("row").innerHTML=E.map((e,i)=>`<div class="fr" data-i="${i}">${face(e)}</div>`).join("");
+$("dots").innerHTML=E.map((_,i)=>`<i data-i="${i}"></i>`).join("");
+const fr=[...document.querySelectorAll(".fr")],dots=[...document.querySelectorAll(".dots i")];
+function sync(){const r=$("row").getBoundingClientRect(),m=r.left+r.width/2;let b=0,bd=1e9;fr.forEach((f,i)=>{const q=f.getBoundingClientRect(),d=Math.abs(q.left+q.width/2-m);if(d<bd){bd=d;b=i}f.style.opacity=d<q.width?1:.6});dots.forEach((d,i)=>d.classList.toggle("on",i==b))}
+$("row").addEventListener("scroll",sync,{passive:true});sync();
+dots.forEach(d=>d.onclick=()=>fr[+d.dataset.i].scrollIntoView({behavior:"smooth",inline:"center",block:"nearest"}));
+let cur=0;const show=i=>{cur=(i+E.length)%E.length;$("big").innerHTML=face(E[cur]);$("lb").classList.add("on")};
+$("row").onclick=e=>{const f=e.target.closest(".fr");if(f)show(+f.dataset.i)};
+$("x").onclick=()=>$("lb").classList.remove("on");$("pv").onclick=()=>show(cur-1);$("nx").onclick=()=>show(cur+1);
+$("lb").onclick=e=>{if(e.target.id=="lb")$("lb").classList.remove("on")};
+// events
+$("evs").innerHTML=E.map((e,i)=>`<div class="ec ${e.cls}"><div class="script">${e.k}</div><p>${e.d}</p><p>${e.t}</p><p class="v">${e.v}</p><div class="cdn" data-t="${e.at}"></div><a class="btn" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(e.k+" – "+C.groom+" Weds "+C.bride)}&dates=${e.s}/${e.end}&location=${encodeURIComponent(e.v)}">📅 Add to Calendar</a></div>`).join("");
+$("tl").innerHTML=TL.map(t=>`<div><small>${t[0]}</small><b>${t[1]}</b><span>${t[2]}</span></div>`).join("");
+$("cts").innerHTML=C.contacts.map(c=>`<div class="ct"><div class="serif" style="font-size:1.4rem">${c.n}</div><a href="tel:${c.n}">📞 Call</a><a class="f" href="https://wa.me/${c.w}">💬 WhatsApp</a></div>`).join("");
+// countdowns
+function tick(){const now=Date.now();
+ const t=Math.max(0,new Date(E[0].at)-now);let x=t;
+ $("cd").innerHTML=[["Days",864e5],["Hours",36e5],["Mins",6e4],["Secs",1e3]].map(([l,ms])=>{const v=Math.floor(x/ms);x-=v*ms;return `<div><b>${String(v).padStart(2,"0")}</b><span>${l}</span></div>`}).join("");
+ document.querySelectorAll(".cdn").forEach(el=>{let d=new Date(el.dataset.t)-now;if(d<=0){el.textContent="Celebrating now ✦";return}
+  const D=Math.floor(d/864e5);d-=D*864e5;const H=Math.floor(d/36e5);d-=H*36e5;const M=Math.floor(d/6e4);d-=M*6e4;el.textContent=`${D}d ${H}h ${M}m ${Math.floor(d/1e3)}s to go`})}
+tick();setInterval(tick,1000);
+// sparkles in hero
+for(let i=0;i<14;i++){const s=document.createElement("span");s.className="sp";s.textContent="✦";s.style.cssText=`left:${R(2,96)}%;top:${R(2,96)}%;font-size:${R(8,24)}px;animation-delay:${R(0,3)}s;animation-duration:${R(2.5,5)}s`;$("hero").appendChild(s)}
+// petals
+function petals(n){const cols=["#d4a853","#c9788f","#e8b7c4","#a8335a","#b8923f","#e3a6b6"];
+ for(let i=0;i<n;i++){const p=document.createElement("i");p.className="petal";const w=R(9,22);
+  p.style.cssText=`left:${R(0,100)}%;width:${w}px;height:${w*.65}px;background:${cols[i%cols.length]};--dx:${R(-90,90)}px;--r:${R(-540,540)}deg;animation-duration:${R(6,12)}s;animation-delay:${R(0,5)}s`;$("pl").appendChild(p)}}
+$("intro").onclick=()=>{$("intro").classList.add("gone");document.body.classList.remove("lock");petals(34);
+ setTimeout(()=>{$("pl").style.opacity=0},14000);setTimeout(()=>$("pl").remove(),17000)};
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add("in")),{threshold:.12});
+document.querySelectorAll(".rv").forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
